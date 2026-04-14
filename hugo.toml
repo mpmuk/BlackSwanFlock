@@ -1,0 +1,43 @@
+baseURL = "https://blackswanflock.com/"
+languageCode = "en-us"
+title = "Black Swan Flock"
+theme = ""
+
+[params]
+  description = "A five-book literary thriller series by Marin Pamukov. The threat models are real."
+  author = "Marin Pamukov"
+  email = "contact@blackswanflock.com"
+  mailchimp = "YOUR_MAILCHIMP_FORM_ACTION_URL"
+  amazon_series = "YOUR_AMAZON_SERIES_URL"
+  github_translation = "https://github.com/YOUR_USERNAME/bsf-bulgarian"
+
+[menu]
+  [[menu.main]]
+    name = "The Series"
+    url = "/series/"
+    weight = 1
+  [[menu.main]]
+    name = "The Science"
+    url = "/the-science/"
+    weight = 2
+  [[menu.main]]
+    name = "Превод / Bulgarian"
+    url = "/bulgarian/"
+    weight = 3
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 4
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 5
+  [[menu.main]]
+    name = "Subscribe"
+    url = "/subscribe/"
+    weight = 6
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

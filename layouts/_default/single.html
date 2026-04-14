@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container container--narrow">
+    {{ if .Params.label }}<p class="label">{{ .Params.label }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ if .Params.subtitle }}<p style="font-size:1.15rem; color:var(--silver-dim); margin-top:0.8rem;">{{ .Params.subtitle }}</p>{{ end }}
+  </div>
+</section>
+<section class="page-body">
+  <div class="container container--narrow prose">
+    {{ .Content }}
+  </div>
+</section>
+{{ end }}

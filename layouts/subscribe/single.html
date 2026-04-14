@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container container--narrow">
+    <p class="label">Signal Log</p>
+    <h1>{{ .Title }}</h1>
+    <p style="font-size:1.1rem; color:var(--silver-dim); margin-top:0.8rem; max-width:480px;">{{ .Params.subtitle }}</p>
+  </div>
+</section>
+<section class="page-body">
+  <div class="container container--narrow">
+    {{ partial "subscribe-form.html" . }}
+    <div style="margin-top:3rem;" class="prose">
+      {{ .Content }}
+    </div>
+  </div>
+</section>
+{{ end }}

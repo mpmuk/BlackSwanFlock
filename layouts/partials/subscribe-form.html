@@ -1,0 +1,19 @@
+<!-- Replace action URL with your Mailchimp form action -->
+<form class="subscribe-form"
+      action="{{ .Site.Params.mailchimp }}"
+      method="post"
+      target="_blank"
+      novalidate>
+  <div class="form-row">
+    <input type="email"
+           name="EMAIL"
+           class="form-input"
+           placeholder="YOUR EMAIL ADDRESS"
+           required>
+    <!-- Mailchimp bot protection — do not remove -->
+    <div style="position:absolute;left:-5000px" aria-hidden="true">
+      <input type="text" name="b_REPLACE_WITH_YOUR_MAILCHIMP_U_PARAM" tabindex="-1" value="">
+    </div>
+    <button type="submit" class="btn btn--primary form-submit">SUBSCRIBE</button>
+  </div>
+</form>

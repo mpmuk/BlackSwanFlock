@@ -1,0 +1,115 @@
+{{ define "main" }}
+<!-- BULGARIAN HERO -->
+<section class="bulgarian-hero">
+  <div class="container">
+    <p class="label">Свободен превод · Free Translation · Open Source</p>
+    <h1 style="max-width:800px; margin-bottom:1rem;">Черен лебед:<br>Сигналът</h1>
+    <p style="font-family:var(--mono); font-size:0.78rem; letter-spacing:0.12em; color:var(--silver-dim); margin-bottom:0.5rem;">Black Swan Flock: The Signal — Bulgarian Edition</p>
+    <p style="max-width:600px; color:var(--silver-dim); font-size:1rem; line-height:1.7; margin-bottom:2rem;">
+      Martin Vasilev is Bulgarian. He monitors networks from Sofia. He writes in Bulgarian internally, precisely, the way he was trained to. The novel was published in English. The warning should also reach its origin.
+    </p>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <a href="{{ .Site.Params.github_translation }}" class="btn btn--primary" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a>
+      <a href="{{ .Site.Params.amazon_series }}" class="btn btn--ghost" target="_blank" rel="noopener">ENGLISH EDITION ON AMAZON ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="page-body" style="padding-top:80px;">
+  <div class="container">
+
+    <!-- Mission statement -->
+    <div class="mission-banner">
+      <strong>Защо този превод съществува / Why this translation exists</strong>
+      Marin Pamukov is a Bulgarian cybersecurity researcher based in Sofia. The Signal's narrator, Martin Vasilev, is a Bulgarian cybersecurity researcher based in Sofia. Bulgarian is Marin's first language. He wrote the series in English as a deliberate authorial choice — but the readers who share his city, his tram lines, his Vitosha, his professional world, should be able to read the warning in their own language. The topic is important. Bulgarian readers need to be able to read this.
+    </div>
+
+    <!-- Three pillars -->
+    <div style="margin-bottom:2rem;">
+      <p class="label" style="margin-bottom:1.5rem;">The Project</p>
+      <h2 style="margin-bottom:2rem;">Free. Open. Bilingual.</h2>
+    </div>
+
+    <div class="collab-grid">
+      <div class="collab-card">
+        <div class="collab-card__icon">📖</div>
+        <div class="collab-card__title">Parallel Bilingual Format</div>
+        <p class="collab-card__body">Each English paragraph is followed immediately by its Bulgarian translation. The source and the draft sit side by side. Useful as a language-learning text. Useful as a translation workshop. Useful for any reader who wants to move between both versions without switching documents.</p>
+      </div>
+      <div class="collab-card">
+        <div class="collab-card__icon">⚙️</div>
+        <div class="collab-card__title">Curated Open Source</div>
+        <p class="collab-card__body">Not fully open (anyone can edit) and not closed (Marin alone translates). The translation lives on GitHub. Contributors are bilingual technical writers and academics with domain expertise. Marin reviews and merges. The ask is framed as a mission: the topic is important and Bulgarian readers need to be able to read this.</p>
+      </div>
+      <div class="collab-card">
+        <div class="collab-card__icon">🔬</div>
+        <div class="collab-card__title">Technically Exact</div>
+        <p class="collab-card__body">The book contains real cybersecurity research: GIDS-IoT, the Negative Selection Neural Network, IoT anomaly detection, Byzantine resilience. Bulgarian academic computer science has specific conventions for these terms. Bulgarian readers in the field will recognize them. Translation uses correct terminology, not approximations.</p>
+      </div>
+    </div>
+
+    <!-- License -->
+    <div class="license-block">
+      <div class="license-block__badge">CC BY-NC-SA 4.0</div>
+      <div class="license-block__text">
+        <strong>Creative Commons Attribution-NonCommercial-ShareAlike 4.0</strong><br>
+        The Bulgarian translation is free to read, share, and build upon. Commercial resale is prohibited. Derivatives must carry the same license. The English-language commercial edition on Amazon remains fully copyrighted and is not affected by this license. The free translation and the commercial original are siblings, not twins.
+      </div>
+    </div>
+
+    <!-- How to contribute -->
+    <div style="margin:4rem 0 2rem;">
+      <p class="label" style="margin-bottom:1.5rem;">How to Contribute</p>
+      <h2 style="margin-bottom:2rem;">The translation workshop is open.</h2>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step">
+        <div>
+          <div class="process-step__title">Read the existing draft</div>
+          <p class="process-step__body">The parallel bilingual document is on GitHub. Read the current state of the translation before proposing changes. Understand the voice: slow, introspective, technically precise, emotionally restrained.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div>
+          <div class="process-step__title">Identify your contribution</div>
+          <p class="process-step__body">You speak Bulgarian. You have domain expertise in cybersecurity, systems engineering, or academic writing. You know Sofia from inside. You can hear when a sentence sounds written-by-outsider to a Sofia reader. Any of these qualifications applies.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div>
+          <div class="process-step__title">Open a pull request</div>
+          <p class="process-step__body">Fork the repository. Make your changes to the bilingual Markdown document. Open a pull request with a brief note explaining what you changed and why. Focus on specific improvements: a technical term, a sentence that doesn't land, a Sofia place name that needs calibration.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div>
+          <div class="process-step__title">Marin reviews and merges</div>
+          <p class="process-step__body">Contributions are proposed, not automatically applied. Marin is the final editor. If your contribution is rejected, you'll receive a note explaining the decision. The goal is a translation good enough to be worth editing by serious bilingual contributors — not a perfect first draft.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div>
+          <div class="process-step__title">Acknowledge the commercial edition</div>
+          <p class="process-step__body">If you find the book through the Bulgarian translation, the English edition is on Amazon. If the work reaches you, the appropriate response is to help it reach others. The novel is fiction. The warning is not.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- What the translation is NOT -->
+    <div style="background:var(--surface-2); border:1px solid var(--border); padding:2rem; margin:3rem 0;">
+      <p class="label" style="margin-bottom:1rem;">Important constraints</p>
+      <p style="font-size:0.9rem; color:var(--silver-dim); margin-bottom:0.8rem;">The Bulgarian translation is distributed exclusively through this website and the project's GitHub repository. It is not and will not be uploaded to ebook retailers. The commercial English edition on Amazon is the canonical commercial artifact. The workshop document is the mission artifact. They should look like siblings, not twins.</p>
+      <p style="font-size:0.9rem; color:var(--silver-dim); margin-bottom:0;">The Book 9 frame — in which an AGI named Ghitter addresses the next AGI — is a literary device. It is not a factual claim. Marin has requested this be stated explicitly wherever the series is discussed.</p>
+    </div>
+
+    <!-- CTA row -->
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; margin:3rem 0 1rem;">
+      <a href="{{ .Site.Params.github_translation }}" class="btn btn--primary" target="_blank" rel="noopener">JOIN THE PROJECT ON GITHUB ↗</a>
+      <a href="{{ .Site.Params.amazon_series }}" class="btn btn--ghost" target="_blank" rel="noopener">READ THE ENGLISH EDITION ↗</a>
+      <a href="/subscribe/" class="btn btn--ghost">SUBSCRIBE FOR UPDATES</a>
+    </div>
+
+  </div>
+</section>
+{{ end }}

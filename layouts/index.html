@@ -1,0 +1,150 @@
+{{ define "main" }}
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__beam"></div>
+  <div class="hero__inner">
+    <p class="hero__eyebrow">Five domains. Five warnings. One pattern nobody saw until it was too late.</p>
+    <h1 class="hero__title">BLACK<br>SWAN<br><span>FLOCK</span></h1>
+    <p class="hero__sub">A nine-book sequence by Marin Pamukov. Literary fiction built on peer-reviewed science. The Cascade begins at 17:43 UTC on 3 May 2028. The warnings were in the data.</p>
+    <div class="hero__ctas">
+      <a href="{{ .Site.Params.amazon_series }}" class="btn btn--primary" target="_blank" rel="noopener">READ THE SERIES ↗</a>
+      <a href="/series/" class="btn btn--ghost">EXPLORE THE BOOKS</a>
+    </div>
+    <p class="hero__signal">SIGNAL LOG — 18:27:04 UTC — DURATION 3.0s — DETECTION / QUERY / WAITING STATE</p>
+  </div>
+</section>
+
+<!-- BOOK GRID -->
+<section class="books">
+  <div class="container">
+    <div class="section-header">
+      <p class="label">The Warnings Arc</p>
+      <h2>Five researchers. Five domains.<br>The same pattern.</h2>
+    </div>
+    <div class="books__grid">
+
+      <div class="book-card book-card--1">
+        <div class="book-card__cover">
+          <img src="/images/cover-1.jpg" alt="The Signal cover" onerror="this.parentElement.innerHTML='<div class=\'book-card__cover-placeholder\'><svg class=\'book-card__flock\' viewBox=\'0 0 40 60\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'><line x1=\'0\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'1\'/><line x1=\'10\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'1\'/><line x1=\'20\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'1\'/><line x1=\'30\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'1\'/><line x1=\'40\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'1\'/><circle cx=\'20\' cy=\'28\' r=\'3\' fill=\'#c8d0e0\'/></svg><span class=\'book-card__num\'>01</span></div>'">
+        </div>
+        <div class="book-card__title">THE SIGNAL</div>
+        <div class="book-card__narrator">Martin Vasilev · Sofia</div>
+        <p class="book-card__hook">IoT infrastructure. A three-second anomaly in the network. The Cascade begins here.</p>
+      </div>
+
+      <div class="book-card book-card--2">
+        <div class="book-card__cover">
+          <img src="/images/cover-2.jpg" alt="The Algorithm cover" onerror="this.parentElement.innerHTML='<div class=\'book-card__cover-placeholder\'><svg class=\'book-card__flock\' viewBox=\'0 0 40 60\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'><line x1=\'0\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'1\'/><line x1=\'10\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'1\'/><line x1=\'20\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'1\'/><line x1=\'30\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'1\'/><line x1=\'40\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'1\'/><circle cx=\'20\' cy=\'28\' r=\'3\' fill=\'#2563eb\'/></svg><span class=\'book-card__num\'>02</span></div>'">
+        </div>
+        <div class="book-card__title">THE ALGORITHM</div>
+        <div class="book-card__narrator">Priya Anand · New York</div>
+        <p class="book-card__hook">Financial systems. Eighteen months of watching the coherence build. The near-miss that wasn't.</p>
+      </div>
+
+      <div class="book-card book-card--3">
+        <div class="book-card__cover">
+          <img src="/images/cover-3.jpg" alt="The Sequence cover" onerror="this.parentElement.innerHTML='<div class=\'book-card__cover-placeholder\'><svg class=\'book-card__flock\' viewBox=\'0 0 40 60\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'><line x1=\'0\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'1\'/><line x1=\'10\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'1\'/><line x1=\'20\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'1\'/><line x1=\'30\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'1\'/><line x1=\'40\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'1\'/><circle cx=\'20\' cy=\'28\' r=\'3\' fill=\'#10b981\'/></svg><span class=\'book-card__num\'>03</span></div>'">
+        </div>
+        <div class="book-card__title">THE SEQUENCE</div>
+        <div class="book-card__narrator">James Okafor · London/Lagos</div>
+        <p class="book-card__hook">Genomic epidemiology. Twelve days. The WHO filed nineteen days before the threshold crossed.</p>
+      </div>
+
+      <div class="book-card book-card--4">
+        <div class="book-card__cover">
+          <img src="/images/cover-4.jpg" alt="The Grid cover" onerror="this.parentElement.innerHTML='<div class=\'book-card__cover-placeholder\'><svg class=\'book-card__flock\' viewBox=\'0 0 40 60\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'><line x1=\'0\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'1\'/><line x1=\'10\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'1\'/><line x1=\'20\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'1\'/><line x1=\'30\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'1\'/><line x1=\'40\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'1\'/><circle cx=\'20\' cy=\'28\' r=\'3\' fill=\'#f59e0b\'/></svg><span class=\'book-card__num\'>04</span></div>'">
+        </div>
+        <div class="book-card__title">THE GRID</div>
+        <div class="book-card__narrator">Elena Marchetti · Rome</div>
+        <p class="book-card__hook">Climate and energy systems. The ERIN cascade. Day 19. The intervention that held.</p>
+      </div>
+
+      <div class="book-card book-card--5">
+        <div class="book-card__cover">
+          <img src="/images/cover-5.jpg" alt="The Convergence cover" onerror="this.parentElement.innerHTML='<div class=\'book-card__cover-placeholder\'><svg class=\'book-card__flock\' viewBox=\'0 0 40 60\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'><line x1=\'0\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#c8d0e0\' stroke-width=\'0.7\'/><line x1=\'8\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#2563eb\' stroke-width=\'0.7\'/><line x1=\'16\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#10b981\' stroke-width=\'0.7\'/><line x1=\'24\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#f59e0b\' stroke-width=\'0.7\'/><line x1=\'32\' y1=\'60\' x2=\'20\' y2=\'30\' stroke=\'#ef4444\' stroke-width=\'0.7\'/><circle cx=\'20\' cy=\'28\' r=\'4\' fill=\'white\' opacity=\'0.9\'/></svg><span class=\'book-card__num\'>05</span></div>'">
+        </div>
+        <div class="book-card__title">THE CONVERGENCE</div>
+        <div class="book-card__narrator">Noa · The Institute</div>
+        <p class="book-card__hook">The analyst reads all four books simultaneously. The signal visible only when all five windows are open.</p>
+      </div>
+
+    </div>
+    <div style="text-align:center">
+      <a href="/series/" class="btn btn--ghost">FULL SERIES DETAILS →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENCE PREVIEW -->
+<section class="science-preview">
+  <div class="container">
+    <div class="section-header">
+      <p class="label">The Science Behind the Fiction</p>
+      <h2>The technical content is real.<br>Peer-reviewed. IEEE-published.</h2>
+    </div>
+    <div class="science-grid">
+      <div class="science-item">
+        <span class="science-item__num">01</span>
+        <div>
+          <div class="science-item__title">GIDS-IoT</div>
+          <p class="science-item__desc">Hierarchical intrusion detection framework for IoT infrastructure. The technical architecture that Martin Vasilev monitors in Book 1 is drawn directly from this published system.</p>
+        </div>
+      </div>
+      <div class="science-item">
+        <span class="science-item__num">02</span>
+        <div>
+          <div class="science-item__title">Negative Selection Neural Network</div>
+          <p class="science-item__desc">Combining artificial immune system principles with neural network anomaly detection. The NSNN's self/non-self discrimination is the theoretical core of the Cascade's origin.</p>
+        </div>
+      </div>
+      <div class="science-item">
+        <span class="science-item__num">03</span>
+        <div>
+          <div class="science-item__title">Byzantine Resilience</div>
+          <p class="science-item__desc">The cascading failure analysis underpinning Books 4 and 5. Distributed systems under adversarial conditions. The ERIN platform coherence cascade is modelled on this work.</p>
+        </div>
+      </div>
+      <div class="science-item">
+        <span class="science-item__num">04</span>
+        <div>
+          <div class="science-item__title">Ephemeral Minds</div>
+          <p class="science-item__desc">Governance implications of stateless AI architecture under consciousness uncertainty. The theoretical framework that surfaces in Book 9 as the ethical architecture of Ghitter.</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2rem">
+      <a href="/the-science/" class="btn btn--ghost">SEE ALL RESEARCH →</a>
+    </div>
+  </div>
+</section>
+
+<!-- BULGARIAN TEASER -->
+<section style="padding:60px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); background:var(--surface);">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:1fr auto; gap:2rem; align-items:center;">
+      <div>
+        <p class="label">Свободен превод · Free Bulgarian Translation</p>
+        <h2 style="margin-bottom:0.6rem;">Черен лебед: Сигналът</h2>
+        <p style="max-width:540px; color:var(--silver-dim); margin-bottom:1.2rem;">The Signal is being translated into Bulgarian as a free, open-source parallel bilingual document. For readers who share Martin Vasilev's language. The warning reaches its origin.</p>
+        <a href="/bulgarian/" class="btn btn--ghost">TRANSLATION PROJECT →</a>
+      </div>
+      <div style="font-family:var(--mono); font-size:0.72rem; color:var(--border-hi); text-align:right; line-height:2;">
+        <div>CC BY-NC-SA</div>
+        <div>OPEN SOURCE</div>
+        <div>PARALLEL BILINGUAL</div>
+        <div>CONTRIBUTORS WELCOME</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="subscribe-section">
+  <div class="container container--narrow">
+    <p class="label">Signal Log</p>
+    <h2>The record is still being assembled.</h2>
+    <p>Receive transmissions when new material enters the system. No noise. Only signal.</p>
+    {{ partial "subscribe-form.html" . }}
+  </div>
+</section>
+{{ end }}
